@@ -5485,6 +5485,25 @@
       "character": "leon",
       "skinType": "noJacket",
       "id": 10260
+    },
+    {
+      "name": "1ROD SKIN 2",
+      "author": "1ROD",
+      "about": "1ROD SKIN 2 by 1ROD. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10282",
+      "image": "https://i.imgur.com/s93IfUw.jpeg",
+      "download": "https://www.mediafire.com/file/rk8kvp0jg9vrbse/1Rod+skin+2.rar/file",
+      "category": "skins",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": "skin-bio4-folder",
+      "installGuide": [],
+      "character": "leon",
+      "skinType": "noJacket",
+      "platformSupport": "both",
+      "id": 10282
     }
   ]
 }
