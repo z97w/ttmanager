@@ -5504,6 +5504,44 @@
       "skinType": "noJacket",
       "platformSupport": "both",
       "id": 10282
+    },
+    {
+      "name": "AKAI SKIN",
+      "author": "Akai",
+      "about": "AKAI SKIN by Akai. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10287",
+      "image": "https://i.imgur.com/7M3m5jb.jpeg",
+      "download": "https://www.mediafire.com/file/ckkw66y1pjx47fl/AKAI+SKIN.rar/file",
+      "category": "skins",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": "skin-bio4-folder",
+      "installGuide": [],
+      "character": "leon",
+      "skinType": "rpd",
+      "platformSupport": "both",
+      "id": 10287
+    },
+    {
+      "name": "Soulless Ashley",
+      "author": "1ROD",
+      "about": "Soulless Ashley by 1ROD. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10285",
+      "image": "https://i.imgur.com/eB1dec6.jpeg",
+      "download": "https://www.mediafire.com/file/anoyc5bjtacq05h/Soulless+Ashley.rar/file",
+      "category": "skins",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": "skin-bio4-folder",
+      "installGuide": [],
+      "character": "ashley",
+      "skinType": "normalAshley",
+      "platformSupport": "both",
+      "id": 10285
     }
   ]
 }
