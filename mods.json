@@ -5542,6 +5542,25 @@
       "skinType": "normalAshley",
       "platformSupport": "both",
       "id": 10285
+    },
+    {
+      "name": "LRX Skin",
+      "author": "LRX",
+      "about": "LRX Skin by LRX. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10291",
+      "image": "https://i.imgur.com/IYPoDb3.jpeg",
+      "download": "https://www.mediafire.com/file/jyp5l547c05ck6w/LRX+Skin.rar/file",
+      "category": "skins",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": "skin-bio4-folder",
+      "installGuide": [],
+      "character": "leon",
+      "skinType": "noJacket",
+      "platformSupport": "both",
+      "id": 10291
     }
   ]
 }
