@@ -5561,6 +5561,25 @@
       "skinType": "noJacket",
       "platformSupport": "both",
       "id": 10291
+    },
+    {
+      "name": "Nuriy Ashley",
+      "author": "Nuriy",
+      "about": "Nuriy Ashley by Nuriy. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10293",
+      "image": "https://i.imgur.com/wFICiHj.jpeg",
+      "download": "https://www.mediafire.com/file/2fpfi5prznefvae/Nuriy+Skin.rar/file",
+      "category": "skins",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": "skin-bio4-folder",
+      "installGuide": [],
+      "character": "ashley",
+      "skinType": "normalAshley",
+      "platformSupport": "both",
+      "id": 10293
     }
   ]
 }
