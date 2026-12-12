@@ -5656,6 +5656,25 @@
       "skinType": "noJacket",
       "platformSupport": "both",
       "id": 10305
+    },
+    {
+      "name": "3BDO Skin",
+      "author": "3BDO",
+      "about": "3BDO Skin by 3BDO. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10311",
+      "image": "https://i.imgur.com/Iv7xmLI.jpeg",
+      "download": "https://www.mediafire.com/file/btuu87vln69wjey/3BDO+Skin.rar/file",
+      "category": "skins",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": "skin-bio4-folder",
+      "installGuide": [],
+      "character": "leon",
+      "skinType": "noJacket",
+      "platformSupport": "both",
+      "id": 10311
     }
   ]
 }
