@@ -5184,6 +5184,7 @@
       "image": "https://i.imgur.com/2BLsFWb.jpeg",
       "download": "https://www.mediafire.com/file/ie28fzaj8ahg55o/walls+of+agony+port+uhd.zip/file",
       "category": "storyMods",
+      "platformSupport": "original",
       "published": false,
       "hidden": false,
       "flagged": false,
@@ -5192,14 +5193,18 @@
       "installGuide": [
         {
           "action": "copy",
+          "from": "Bin32",
+          "to": ""
+        },
+        {
+          "action": "copy",
           "from": "BIO4",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "to": ""
         }
       ],
       "modLength": "medium",
       "lootDensity": "abundant",
       "difficulty": "Medium",
-      "platformSupport": "original",
       "id": 10276
     },
     {
