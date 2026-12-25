@@ -5633,6 +5633,7 @@
       "image": "https://i.imgur.com/UHo8rSQ.jpeg",
       "download": "https://www.mediafire.com/file/cu7hpn1avjgpx91/NEW+MOD+WHISPER+OFF+HELL.rar/file",
       "category": "storyMods",
+      "platformSupport": "original",
       "published": false,
       "hidden": false,
       "flagged": false,
@@ -5641,14 +5642,18 @@
       "installGuide": [
         {
           "action": "copy",
+          "from": "Bin32",
+          "to": ""
+        },
+        {
+          "action": "copy",
           "from": "BIO4",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "to": ""
         }
       ],
       "modLength": "long",
       "lootDensity": "abundant",
       "difficulty": "Hard",
-      "platformSupport": "original",
       "id": 10257
     },
     {
