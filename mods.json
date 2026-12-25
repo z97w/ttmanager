@@ -5723,6 +5723,7 @@
       "image": "https://i.imgur.com/V37ox9l.jpeg",
       "download": "https://www.mediafire.com/file/6pzs3km362srwko/path+of+evil+uhd.rar/file",
       "category": "storyMods",
+      "platformSupport": "original",
       "published": false,
       "hidden": false,
       "flagged": false,
@@ -5731,14 +5732,18 @@
       "installGuide": [
         {
           "action": "copy",
+          "from": "Bin32",
+          "to": ""
+        },
+        {
+          "action": "copy",
           "from": "BIO4",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "to": ""
         }
       ],
       "modLength": "medium",
       "lootDensity": "abundant",
       "difficulty": "Medium",
-      "platformSupport": "original",
       "id": 10313
     },
     {
