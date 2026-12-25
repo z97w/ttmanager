@@ -3139,27 +3139,35 @@
       "installType": "standard-bin32-bio4"
     },
     {
-      "id": 10132,
-      "published": false,
-      "localOnly": false,
-      "source": "https://hevilzplatform.com/mod/10132",
       "name": "Hunters Play",
       "author": "Miner",
       "about": "By Miner. Medium difficulty full overhaul mod.",
-      "modLength": "short",
-      "platformSupport": "original",
-      "lootDensity": "low",
-      "difficulty": "Medium",
-      "category": "storyMods",
+      "source": "https://hevilzplatform.com/mod/10132",
       "image": "https://cdn.jsdelivr.net/gh/hevillz/hevilz-assets@main/story/83.jpg",
       "download": "https://www.mediafire.com/file/1br653hdhyefmxc/Hunters+Play+Mod.zip/file",
+      "category": "storyMods",
+      "platformSupport": "original",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
       "installGuide": [
         {
           "action": "copy",
-          "from": "***FILL_IN_ARCHIVE_INTERNAL_PATH***",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "from": "Bin32",
+          "to": ""
+        },
+        {
+          "action": "copy",
+          "from": "BIO4",
+          "to": ""
         }
-      ]
+      ],
+      "modLength": "short",
+      "lootDensity": "low",
+      "difficulty": "Medium",
+      "id": 10132
     },
     {
       "id": 10133,
