@@ -5714,6 +5714,299 @@
       "skinType": "noJacket",
       "platformSupport": "both",
       "id": 10311
+    },
+    {
+      "name": "Path Of Evil",
+      "author": "Abu Abdullah",
+      "about": "Path Of Evil by Abu Abdullah. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10313",
+      "image": "https://i.imgur.com/V37ox9l.jpeg",
+      "download": "https://www.mediafire.com/file/6pzs3km362srwko/path+of+evil+uhd.rar/file",
+      "category": "storyMods",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
+      "installGuide": [
+        {
+          "action": "copy",
+          "from": "BIO4",
+          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+        }
+      ],
+      "modLength": "medium",
+      "lootDensity": "abundant",
+      "difficulty": "Medium",
+      "platformSupport": "original",
+      "id": 10313
+    },
+    {
+      "name": "Life Is Impossible",
+      "author": "kaiyo",
+      "about": "Life Is Impossible by kaiyo. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10312",
+      "image": "https://i.imgur.com/e313LwY.jpeg",
+      "download": "https://www.mediafire.com/file/5f026e08es7jvmi/Life+is+impossible.rar/file",
+      "category": "storyMods",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
+      "installGuide": [
+        {
+          "action": "copy",
+          "from": "BIO4",
+          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+        }
+      ],
+      "modLength": "short",
+      "lootDensity": "medium",
+      "difficulty": "Hard",
+      "platformSupport": "original",
+      "id": 10312
+    },
+    {
+      "name": "Welcome Home Mod",
+      "author": "iKhalid",
+      "about": "Welcome Home Mod by iKhalid. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10309",
+      "image": "https://i.imgur.com/hlth6SV.jpeg",
+      "download": "https://www.mediafire.com/file/zvxwwpx4d9vuest/Welcome+Home.rar/file",
+      "category": "storyMods",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
+      "installGuide": [
+        {
+          "action": "copy",
+          "from": "BIO4",
+          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+        }
+      ],
+      "modLength": "short",
+      "lootDensity": "medium",
+      "difficulty": "Hard",
+      "platformSupport": "original",
+      "id": 10309
+    },
+    {
+      "name": "There Is No Turning Back",
+      "author": "Douglas Gamer",
+      "about": "There Is No Turning Back by Douglas Gamer. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10307",
+      "image": "https://i.imgur.com/2SF5I8j.jpeg",
+      "download": "https://www.mediafire.com/file/vz9b5wqnpmz18xi/MOD+THERE´S+NO+TURNING+BACK.rar/file",
+      "category": "storyMods",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
+      "installGuide": [
+        {
+          "action": "copy",
+          "from": "BIO4",
+          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+        }
+      ],
+      "modLength": "medium",
+      "lootDensity": "medium",
+      "difficulty": "Hard",
+      "platformSupport": "hd",
+      "id": 10307
+    },
+    {
+      "name": "Blood Of The Forgotten",
+      "author": "Nottobiii7",
+      "about": "Blood Of The Forgotten by Nottobiii7. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10308",
+      "image": "https://i.imgur.com/nKk7bJ1.jpeg",
+      "download": "https://www.mediafire.com/file/rfoe6z9zjon9916/Blood+Of+The+ForgottenHD1.1++-+By+-+Notttobiiii7.rar/file",
+      "category": "storyMods",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
+      "installGuide": [
+        {
+          "action": "copy",
+          "from": "BIO4",
+          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+        }
+      ],
+      "modLength": "long",
+      "lootDensity": "medium",
+      "difficulty": "Hard",
+      "platformSupport": "hd",
+      "id": 10308
+    },
+    {
+      "name": "Violet Relic Pack",
+      "author": "Nottobi",
+      "about": "Violet Relic Pack by Nottobi. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10306",
+      "image": "https://i.imgur.com/5GWUBZ4.jpeg",
+      "download": "https://www.mediafire.com/file/64t0dzngo0dsjqz/VIOLET+RELIC+-+By+-+Notttobiiii7.rar/file",
+      "category": "weapons",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
+      "installGuide": [
+        {
+          "action": "copy",
+          "from": "BIO4",
+          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+        }
+      ],
+      "id": 10306
+    },
+    {
+      "name": "PLAGA INFERNO",
+      "author": "kaiyo",
+      "about": "PLAGA INFERNO by kaiyo. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10290",
+      "image": "https://i.imgur.com/VNCWs48.png",
+      "download": "https://www.mediafire.com/file/p8g5zdfutg8vtac/THE+PLAGA+INFERNO.rar/file",
+      "category": "storyMods",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
+      "installGuide": [
+        {
+          "action": "copy",
+          "from": "BIO4",
+          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+        }
+      ],
+      "modLength": "medium",
+      "lootDensity": "abundant",
+      "difficulty": "Medium",
+      "platformSupport": "original",
+      "id": 10290
+    },
+    {
+      "name": "Ended Line Pack",
+      "author": "Dax",
+      "about": "Ended Line Pack by Dax. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10304",
+      "image": "https://i.imgur.com/wiTSnft.jpeg",
+      "download": "https://www.mediafire.com/file/wtsgp0cuibx6e3y/Ended+Line+Pack.rar/file",
+      "category": "weapons",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
+      "installGuide": [
+        {
+          "action": "copy",
+          "from": "BIO4",
+          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+        }
+      ],
+      "id": 10304
+    },
+    {
+      "name": "Your Dark Soul",
+      "author": "3ss0",
+      "about": "Your Dark Soul by 3ss0. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10303",
+      "image": "https://i.imgur.com/onVH97z.jpeg",
+      "download": "https://www.mediafire.com/file/48qo4q291hj55py/Your+Dark+soul.rar/file",
+      "category": "storyMods",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
+      "installGuide": [
+        {
+          "action": "copy",
+          "from": "BIO4",
+          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+        }
+      ],
+      "modLength": "short",
+      "lootDensity": "medium",
+      "difficulty": "Hard",
+      "platformSupport": "hd",
+      "id": 10303
+    },
+    {
+      "name": "Mozza Endless Horror",
+      "author": "Mozza",
+      "about": "Mozza Endless Horror by Mozza. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10302",
+      "image": "https://i.imgur.com/7hBenNa.jpeg",
+      "download": "https://www.mediafire.com/file/0hnn6x5jtf92yan/MOZZA+ENDLESS+HORROR+UHD.rar/file",
+      "category": "storyMods",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
+      "installGuide": [
+        {
+          "action": "copy",
+          "from": "BIO4",
+          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+        }
+      ],
+      "modLength": "long",
+      "lootDensity": "abundant",
+      "difficulty": "Very Hard",
+      "platformSupport": "original",
+      "id": 10302
+    },
+    {
+      "name": "Golden Weapons Mod",
+      "author": "Almutairi",
+      "about": "Golden Weapons Mod by Almutairi. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10301",
+      "image": "https://i.imgur.com/fPARfam.jpeg",
+      "download": "https://www.mediafire.com/file/ms6hopwddn3u9xu/Re4-UHD+Golden+Weapons.rar/file",
+      "category": "weapons",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
+      "installGuide": [
+        {
+          "action": "copy",
+          "from": "BIO4",
+          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+        }
+      ],
+      "id": 10301
+    },
+    {
+      "name": "RYOMEN SKIN 2",
+      "author": "RYOMEN",
+      "about": "By RYOMEN",
+      "source": "https://hevilzplatform.com/mod/10283",
+      "image": "https://i.imgur.com/CmxRyfr.jpeg",
+      "download": "https://www.mediafire.com/file/5b8xk8rgq96xxiy/RYOMEN+SKIN+2.rar/file",
+      "category": "skins",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": "skin-bio4-folder",
+      "installGuide": [],
+      "character": "leon",
+      "skinType": "noJacket",
+      "platformSupport": "both",
+      "id": 10283
     }
   ]
 }
