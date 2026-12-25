@@ -92,8 +92,8 @@
         },
         {
           "action": "copy",
-          "from": "snd/wep06",
-          "to": "BIO4/snd/wep06"
+          "from": "snd/wep06.xwb",
+          "to": "BIO4/snd/wep06.xwb"
         },
         {
           "action": "copy",
@@ -369,8 +369,28 @@
       "installGuide": [
         {
           "action": "copy",
-          "from": "BIO4",
-          "to": "BIO4"
+          "from": "Em",
+          "to": "BIO4/Em"
+        },
+        {
+          "action": "copy",
+          "from": "Etc",
+          "to": "BIO4/Etc"
+        },
+        {
+          "action": "copy",
+          "from": "ImagePackHD",
+          "to": "BIO4/ImagePackHD"
+        },
+        {
+          "action": "copy",
+          "from": "snd",
+          "to": "BIO4/snd"
+        },
+        {
+          "action": "copy",
+          "from": "SS",
+          "to": "BIO4/SS"
         },
         {
           "action": "delete",
@@ -688,7 +708,7 @@
         },
         {
           "action": "deleteMatching",
-          "from": "Must Be Deleted/ImagePackHD",
+          "from": "New Weapons Pack (Steam Version)/Must Be Deleted From Your Game/ImagePackHD",
           "to": "BIO4/ImagePackHD"
         },
         {
@@ -698,7 +718,7 @@
         },
         {
           "action": "deleteMatching",
-          "from": "Must Be Deleted/Em",
+          "from": "New Weapons Pack (Steam Version)/Must Be Deleted From Your Game/Em",
           "to": "BIO4/Em"
         },
         {
@@ -708,7 +728,7 @@
         },
         {
           "action": "deleteMatching",
-          "from": "Must Be Deleted/SS/cmn",
+          "from": "New Weapons Pack (Steam Version)/Must Be Deleted From Your Game/SS/cmn",
           "to": "BIO4/SS/cmn"
         },
         {
@@ -718,7 +738,7 @@
         },
         {
           "action": "deleteMatching",
-          "from": "Must Be Deleted/SS/item",
+          "from": "New Weapons Pack (Steam Version)/Must Be Deleted From Your Game/SS/item",
           "to": "BIO4/SS/item"
         },
         {
@@ -921,32 +941,7 @@
       "category": "characters",
       "image": "https://i.ytimg.com/vi/2y31wv61QQE/hqdefault.jpg",
       "download": "https://www.mediafire.com/file/u1s3byfn4g8bjyl/Krauser_Mod.rar/file",
-      "installGuide": [
-        {
-          "action": "delete",
-          "target": "BIO4/ss/cmn/ss_wep11.dat.lfs"
-        },
-        {
-          "action": "copy",
-          "from": "Krauser boss x2 delete/item",
-          "to": "BIO4/ss/item"
-        },
-        {
-          "action": "copy",
-          "from": "Em",
-          "to": "BIO4/em"
-        },
-        {
-          "action": "copy",
-          "from": "imagepackhd",
-          "to": "BIO4/imagepackhd"
-        },
-        {
-          "action": "copy",
-          "from": "Resident Evil 4 UHD Krauser Combat Pack/BIO4",
-          "to": "BIO4"
-        }
-      ]
+      "installType": "character-bio4-folder"
     },
     {
       "id": 10016,
@@ -1033,7 +1028,7 @@
       "category": "characters",
       "image": "https://i.ytimg.com/vi/mlzfw2bdxDw/hqdefault.jpg",
       "download": "https://www.mediafire.com/file/6vgzc1pbm8tp8rk/Re4-UHD+Wesker+In+Story+Mode.rar/file",
-      "installType": "character-bio4-folder"
+      "installType": "bin32-folder"
     },
     {
       "id": 10019,
@@ -2241,12 +2236,12 @@
           "installGuide": [
             {
               "action": "copy",
-              "from": "Main Hall Recolor (HD Project)/0000001a.pack.yz2",
+              "from": "Main Hall Recolor ( HD Project )/0000001a.pack.yz2",
               "to": "BIO4/imagepackhd/0000001a.pack.yz2"
             },
             {
               "action": "copy",
-              "from": "Main Hall Recolor (HD Project)/44000208.pack",
+              "from": "Main Hall Recolor ( HD Project )/44000208.pack",
               "to": "BIO4/imagepackhd/44000208.pack"
             }
           ]
@@ -2331,8 +2326,8 @@
       "installGuide": [
         {
           "action": "copy",
-          "from": "imagepackhd",
-          "to": "BIO4/imagepackhd"
+          "from": "Arabic Version Mod v2 By Hevilz",
+          "to": "BIO4/ImagePackHD"
         }
       ]
     },
@@ -3482,24 +3477,56 @@
       "installType": null,
       "installGuide": [
         {
-          "action": "select",
-          "folder": "على اللعبة الاصلية"
+          "action": "copy",
+          "from": "اللعبة الأصلية/Bin32",
+          "to": "Bin32"
         },
         {
           "action": "copy",
-          "from": "Bin32",
-          "to": "Bin32/"
-        },
-        {
-          "action": "copy",
-          "from": "BIO4",
-          "to": "BIO4/"
+          "from": "اللعبة الأصلية/BIO4",
+          "to": "BIO4"
         }
       ],
       "modLength": "medium",
       "lootDensity": "abundant",
       "difficulty": "Easy",
-      "id": 10151
+      "id": 10151,
+      "installVariants": [
+        {
+          "id": "hdProject",
+          "detect": {
+            "hdProjectActive": true
+          },
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "HD Project/Bin32",
+              "to": "Bin32"
+            },
+            {
+              "action": "copy",
+              "from": "HD Project/BIO4",
+              "to": "BIO4"
+            }
+          ]
+        },
+        {
+          "id": "normal",
+          "default": true,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "اللعبة الأصلية/Bin32",
+              "to": "Bin32"
+            },
+            {
+              "action": "copy",
+              "from": "اللعبة الأصلية/BIO4",
+              "to": "BIO4"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": 10152,
@@ -3705,8 +3732,14 @@
               },
               {
                 "id": "extra",
-                "label": "EXTRA (Alternate Hell Variant)",
-                "namedFolderCopy": "EXTRA"
+                "label": "CAIQUE HUD",
+                "installGuide": [
+                  {
+                    "action": "copy",
+                    "from": "EXTRA/CAIQUE HUD/BIO4",
+                    "to": "BIO4"
+                  }
+                ]
               }
             ]
           }
@@ -4677,9 +4710,15 @@
       "category": "skins",
       "image": "https://i.imgur.com/x7hemLd.jpeg",
       "download": "https://www.mediafire.com/file/o6tozgpsyfwi2vw/REimaginatorr+Skin.rar/file",
-      "installType": "skin-bio4-folder",
       "character": "leon",
-      "skinType": "noJacket"
+      "skinType": "noJacket",
+      "installGuide": [
+        {
+          "action": "copy",
+          "from": "REimaginatorr Skin",
+          "to": "BIO4"
+        }
+      ]
     },
     {
       "id": 10219,
@@ -5104,7 +5143,7 @@
       "download": "https://www.mediafire.com/file/bxjs5qbbeynyu76/ABUSFIR2+SKIN.rar/file",
       "category": "skins",
       "platformSupport": "both",
-      "published": false,
+      "published": true,
       "hidden": false,
       "flagged": false,
       "localOnly": false,
