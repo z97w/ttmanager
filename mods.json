@@ -5842,6 +5842,7 @@
       "image": "https://i.imgur.com/nKk7bJ1.jpeg",
       "download": "https://www.mediafire.com/file/rfoe6z9zjon9916/Blood+Of+The+ForgottenHD1.1++-+By+-+Notttobiiii7.rar/file",
       "category": "storyMods",
+      "platformSupport": "hd",
       "published": false,
       "hidden": false,
       "flagged": false,
@@ -5850,14 +5851,18 @@
       "installGuide": [
         {
           "action": "copy",
+          "from": "Bin32",
+          "to": ""
+        },
+        {
+          "action": "copy",
           "from": "BIO4",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "to": ""
         }
       ],
       "modLength": "long",
       "lootDensity": "medium",
       "difficulty": "Hard",
-      "platformSupport": "hd",
       "id": 10308
     },
     {
