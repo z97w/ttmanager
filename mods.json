@@ -5953,6 +5953,7 @@
       "image": "https://i.imgur.com/onVH97z.jpeg",
       "download": "https://www.mediafire.com/file/48qo4q291hj55py/Your+Dark+soul.rar/file",
       "category": "storyMods",
+      "platformSupport": "hd",
       "published": false,
       "hidden": false,
       "flagged": false,
@@ -5961,14 +5962,18 @@
       "installGuide": [
         {
           "action": "copy",
+          "from": "Bin32",
+          "to": ""
+        },
+        {
+          "action": "copy",
           "from": "BIO4",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "to": ""
         }
       ],
       "modLength": "short",
       "lootDensity": "medium",
       "difficulty": "Hard",
-      "platformSupport": "hd",
       "id": 10303
     },
     {
