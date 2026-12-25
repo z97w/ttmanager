@@ -5110,6 +5110,7 @@
       "image": "https://i.imgur.com/tDev7ZJ.jpeg",
       "download": "https://www.mediafire.com/file/dfjtzu4zecpo9ox/MOD+PATCH+OF+THE+DAMNED.rar/file",
       "category": "storyMods",
+      "platformSupport": "original",
       "published": false,
       "hidden": false,
       "flagged": false,
@@ -5118,14 +5119,18 @@
       "installGuide": [
         {
           "action": "copy",
+          "from": "Bin32",
+          "to": ""
+        },
+        {
+          "action": "copy",
           "from": "BIO4",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "to": ""
         }
       ],
       "modLength": "long",
       "lootDensity": "abundant",
       "difficulty": "Hard",
-      "platformSupport": "original",
       "id": 10280
     },
     {
