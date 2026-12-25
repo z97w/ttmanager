@@ -2565,15 +2565,12 @@
       "about": "By AF_PV. Medium difficulty full overhaul mod.",
       "source": "https://hevilzplatform.com/mod/10101",
       "image": "https://i.imgur.com/rbi94Il.jpeg",
-      "download": "https://www.mediafire.com/file/mkswbksqkvj15g0/Room+Nightmares.rar/file",
+      "download": "https://www.mediafire.com/file_premium/6v7vdxflm2t6zm0/Rooms_nightmares.rar/file",
       "category": "storyMods",
       "platformSupport": "original",
       "published": true,
-      "hidden": false,
-      "flagged": false,
       "localOnly": false,
       "installType": "standard-bin32-bio4",
-      "installGuide": [],
       "modLength": "short",
       "lootDensity": "abundant",
       "difficulty": "Medium",
@@ -5293,8 +5290,13 @@
       "installGuide": [
         {
           "action": "copy",
+          "from": "Bin32",
+          "to": ""
+        },
+        {
+          "action": "copy",
           "from": "BIO4",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "to": ""
         }
       ],
       "id": 10269
@@ -6037,7 +6039,7 @@
       "image": "https://i.imgur.com/fPARfam.jpeg",
       "download": "https://www.mediafire.com/file/ms6hopwddn3u9xu/Re4-UHD+Golden+Weapons.rar/file",
       "category": "weapons",
-      "published": true,
+      "published": false,
       "hidden": false,
       "flagged": false,
       "localOnly": false,
@@ -6045,13 +6047,8 @@
       "installGuide": [
         {
           "action": "copy",
-          "from": "Bin32",
-          "to": ""
-        },
-        {
-          "action": "copy",
           "from": "BIO4",
-          "to": ""
+          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
         }
       ],
       "id": 10301
