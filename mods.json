@@ -5392,6 +5392,7 @@
       "image": "https://i.imgur.com/87lL0BP.jpeg",
       "download": "https://www.mediafire.com/file/qriw0csuj87u1fk/RE4+UHD+MOD+THE+SILENT+TORMENT+BY+MOHANAD.rar/file",
       "category": "storyMods",
+      "platformSupport": "original",
       "published": false,
       "hidden": false,
       "flagged": false,
@@ -5400,14 +5401,18 @@
       "installGuide": [
         {
           "action": "copy",
+          "from": "Bin32",
+          "to": ""
+        },
+        {
+          "action": "copy",
           "from": "BIO4",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "to": ""
         }
       ],
       "modLength": "short",
       "lootDensity": "abundant",
       "difficulty": "Hard",
-      "platformSupport": "original",
       "id": 10265
     },
     {
