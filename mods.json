@@ -5061,23 +5061,26 @@
       "platformSupport": "original"
     },
     {
-      "id": 10254,
-      "published": false,
-      "localOnly": false,
-      "source": "https://hevilzplatform.com/mod/10254",
       "name": "DOOM DEMON MEGA",
       "author": "real",
       "about": "This mod replaces the Mega Salvador's skin to Zombie Demon From Doom Eternal Game",
-      "category": "enemies",
+      "source": "https://hevilzplatform.com/mod/10254",
       "image": "https://i.imgur.com/riZTht1.jpeg",
       "download": "https://www.mediafire.com/file/4q84iz01gqch6ro/Mega+Salvador+Doom+Demon.rar/file",
+      "category": "enemies",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
       "installGuide": [
         {
           "action": "copy",
-          "from": "***FILL_IN_ARCHIVE_INTERNAL_PATH***",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "from": "BIO4",
+          "to": ""
         }
-      ]
+      ],
+      "id": 10254
     },
     {
       "id": 10255,
