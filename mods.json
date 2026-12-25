@@ -2560,21 +2560,24 @@
       "hidden": true
     },
     {
-      "id": 10101,
-      "published": true,
-      "localOnly": false,
-      "source": "https://hevilzplatform.com/mod/10101",
       "name": "Rooms Nightmares",
       "author": "AF_PV",
       "about": "By AF_PV. Medium difficulty full overhaul mod.",
-      "modLength": "short",
+      "source": "https://hevilzplatform.com/mod/10101",
+      "image": "https://i.imgur.com/rbi94Il.jpeg",
+      "download": "https://www.mediafire.com/file/mkswbksqkvj15g0/Room+Nightmares.rar/file",
+      "category": "storyMods",
       "platformSupport": "original",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": "standard-bin32-bio4",
+      "installGuide": [],
+      "modLength": "short",
       "lootDensity": "abundant",
       "difficulty": "Medium",
-      "category": "storyMods",
-      "image": "https://i.imgur.com/rbi94Il.jpeg",
-      "download": "https://www.mediafire.com/file_premium/6v7vdxflm2t6zm0/Rooms_nightmares.rar/file",
-      "installType": "standard-bin32-bio4"
+      "id": 10101
     },
     {
       "id": 10102,
