@@ -5754,6 +5754,7 @@
       "image": "https://i.imgur.com/e313LwY.jpeg",
       "download": "https://www.mediafire.com/file/5f026e08es7jvmi/Life+is+impossible.rar/file",
       "category": "storyMods",
+      "platformSupport": "original",
       "published": false,
       "hidden": false,
       "flagged": false,
@@ -5762,14 +5763,18 @@
       "installGuide": [
         {
           "action": "copy",
+          "from": "Bin32",
+          "to": ""
+        },
+        {
+          "action": "copy",
           "from": "BIO4",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "to": ""
         }
       ],
       "modLength": "short",
       "lootDensity": "medium",
       "difficulty": "Hard",
-      "platformSupport": "original",
       "id": 10312
     },
     {
