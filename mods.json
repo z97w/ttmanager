@@ -5811,6 +5811,7 @@
       "image": "https://i.imgur.com/2SF5I8j.jpeg",
       "download": "https://www.mediafire.com/file/vz9b5wqnpmz18xi/MOD+THERE´S+NO+TURNING+BACK.rar/file",
       "category": "storyMods",
+      "platformSupport": "hd",
       "published": false,
       "hidden": false,
       "flagged": false,
@@ -5819,14 +5820,18 @@
       "installGuide": [
         {
           "action": "copy",
+          "from": "Bin32",
+          "to": ""
+        },
+        {
+          "action": "copy",
           "from": "BIO4",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "to": ""
         }
       ],
       "modLength": "medium",
       "lootDensity": "medium",
       "difficulty": "Hard",
-      "platformSupport": "hd",
       "id": 10307
     },
     {
