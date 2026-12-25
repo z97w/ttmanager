@@ -35,11 +35,12 @@
         "byHevilz"
       ],
       "published": true,
+      "localOnly": false,
+      "installGuide": [],
+      "id": 10002,
       "hidden": false,
       "flagged": false,
-      "localOnly": false,
       "installType": null,
-      "installGuide": [],
       "patches": [
         {
           "name": "Original ammo boxes",
@@ -87,8 +88,7 @@
             }
           ]
         }
-      ],
-      "id": 10002
+      ]
     },
     {
       "id": 10003,
@@ -5602,6 +5602,7 @@
       "image": "https://i.imgur.com/tF4qsNO.jpeg",
       "download": "https://www.mediafire.com/file/r7twvboxiiod5ex/The+Greedy+Merchant.rar/file",
       "category": "storyMods",
+      "platformSupport": "hd",
       "published": false,
       "hidden": false,
       "flagged": false,
@@ -5610,14 +5611,18 @@
       "installGuide": [
         {
           "action": "copy",
+          "from": "Bin32",
+          "to": ""
+        },
+        {
+          "action": "copy",
           "from": "BIO4",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "to": ""
         }
       ],
       "modLength": "short",
       "lootDensity": "medium",
       "difficulty": "Hard",
-      "platformSupport": "hd",
       "id": 10259
     },
     {
