@@ -5679,12 +5679,13 @@
     },
     {
       "name": "Nuriy Ashley Playable",
-      "author": "ميار",
+      "author": "Mayar",
       "about": "Nuriy Ashley Playable by ميار. A community-contributed modification for the Hevilz archive.",
       "source": "https://hevilzplatform.com/mod/10305",
       "image": "https://i.imgur.com/AiZNybl.jpeg",
       "download": "https://www.mediafire.com/file/rxfzwy1w9p2toc7/Nuriy+Ashley+Playable.rar/file",
       "category": "skins",
+      "platformSupport": "both",
       "published": true,
       "hidden": false,
       "flagged": false,
@@ -5693,7 +5694,6 @@
       "installGuide": [],
       "character": "leon",
       "skinType": "noJacket",
-      "platformSupport": "both",
       "id": 10305
     },
     {
