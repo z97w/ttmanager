@@ -5881,8 +5881,13 @@
       "installGuide": [
         {
           "action": "copy",
+          "from": "Bin32",
+          "to": ""
+        },
+        {
+          "action": "copy",
           "from": "BIO4",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "to": ""
         }
       ],
       "id": 10306
