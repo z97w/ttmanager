@@ -4984,23 +4984,26 @@
       "id": 10240
     },
     {
-      "id": 10242,
-      "published": false,
-      "localOnly": false,
-      "source": "https://hevilzplatform.com/mod/10242",
       "name": "DARK MEGA SKIN",
       "author": "m5aui",
       "about": "This Mod changes the Mega salvador skin texture",
-      "category": "enemies",
+      "source": "https://hevilzplatform.com/mod/10242",
       "image": "https://i.imgur.com/eWQL39z.jpeg",
       "download": "https://www.mediafire.com/file/wt9o9bxcealaga5/DARK+MEGA.rar/file",
+      "category": "enemies",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
       "installGuide": [
         {
           "action": "copy",
-          "from": "***FILL_IN_ARCHIVE_INTERNAL_PATH***",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "from": "BIO4",
+          "to": ""
         }
-      ]
+      ],
+      "id": 10242
     },
     {
       "id": 10245,
