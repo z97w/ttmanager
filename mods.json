@@ -4962,23 +4962,26 @@
       "id": 10238
     },
     {
-      "id": 10240,
-      "published": false,
-      "localOnly": false,
-      "source": "https://hevilzplatform.com/mod/10240",
       "name": "Bandicoot MEGA",
       "author": "TEX",
       "about": "This mod replaces the Mega Salvador's skin to Crash Bandicoot skin",
-      "category": "enemies",
+      "source": "https://hevilzplatform.com/mod/10240",
       "image": "https://i.imgur.com/S5s7Pic.jpeg",
       "download": "https://www.mediafire.com/file/yag4m2k9k3ynbf8/Bandicoot+MEGA+SKIN.rar/file",
+      "category": "enemies",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
       "installGuide": [
         {
           "action": "copy",
-          "from": "***FILL_IN_ARCHIVE_INTERNAL_PATH***",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "from": "BIO4",
+          "to": ""
         }
-      ]
+      ],
+      "id": 10240
     },
     {
       "id": 10242,
