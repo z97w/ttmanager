@@ -5440,6 +5440,7 @@
       "image": "https://i.imgur.com/55LIr5X.jpeg",
       "download": "https://www.mediafire.com/file/4jmpz69wsd4h3rw/OPERATION+ALPHA.rar/file",
       "category": "storyMods",
+      "platformSupport": "hd",
       "published": false,
       "hidden": false,
       "flagged": false,
@@ -5448,14 +5449,18 @@
       "installGuide": [
         {
           "action": "copy",
+          "from": "Bin32",
+          "to": ""
+        },
+        {
+          "action": "copy",
           "from": "BIO4",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "to": ""
         }
       ],
       "modLength": "short",
       "lootDensity": "medium",
       "difficulty": "Medium",
-      "platformSupport": "hd",
       "id": 10268
     },
     {
