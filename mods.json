@@ -24,26 +24,71 @@
       ]
     },
     {
-      "id": 10002,
-      "published": false,
-      "localOnly": false,
-      "source": "https://hevilzplatform.com/mod/10002",
       "name": "Remodel All Weapons",
       "author": "Hevilz",
       "about": "Complete remodel of every weapon in the game.",
+      "source": "https://hevilzplatform.com/mod/10002",
+      "image": "https://i.ytimg.com/vi/AmpXFfB5HEA/hqdefault.jpg",
+      "download": "https://www.mediafire.com/file/zkn2bumzfysh0tp/Re4-UHD_All_Weapons_Remodeled_By_Hevilz.rar/file",
       "category": [
         "weapons",
         "byHevilz"
       ],
-      "image": "https://i.ytimg.com/vi/AmpXFfB5HEA/hqdefault.jpg",
-      "download": "https://www.mediafire.com/file/zkn2bumzfysh0tp/Re4-UHD_All_Weapons_Remodeled_By_Hevilz.rar/file",
-      "installGuide": [
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
+      "installGuide": [],
+      "patches": [
         {
-          "action": "copy",
-          "from": "***FILL_IN_ARCHIVE_INTERNAL_PATH***",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "name": "Original ammo boxes",
+          "type": "patch",
+          "required": true,
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Re4-UHD All Weapons Remodeled By Hevilz/Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "Re4-UHD All Weapons Remodeled By Hevilz/BIO4",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "Re4-UHD All Weapons Remodeled By Hevilz/Main Options/Original Ammo Boxes",
+              "to": "BIO4/ImagePackHD"
+            }
+          ]
+        },
+        {
+          "name": "New ammo boxes",
+          "type": "patch",
+          "required": true,
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Re4-UHD All Weapons Remodeled By Hevilz/Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "Re4-UHD All Weapons Remodeled By Hevilz/BIO4",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "Re4-UHD All Weapons Remodeled By Hevilz/Main Options/New Ammo Boxes",
+              "to": "BIO4/ImagePackHD"
+            }
+          ]
         }
-      ]
+      ],
+      "id": 10002
     },
     {
       "id": 10003,
