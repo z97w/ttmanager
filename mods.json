@@ -5141,22 +5141,92 @@
       "image": "https://i.imgur.com/QRsYGU5.jpeg",
       "download": "https://www.mediafire.com/file/ddlhr5k8k2w8518/Hollow+Radiance+(UHD).rar/file",
       "category": "storyMods",
+      "platformSupport": "original",
       "published": false,
       "hidden": false,
       "flagged": false,
       "localOnly": false,
       "installType": null,
-      "installGuide": [
+      "installGuide": [],
+      "patches": [
         {
-          "action": "copy",
-          "from": "BIO4",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "name": "Normal",
+          "type": "difficulty",
+          "required": true,
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Hollow Radiance/Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "Hollow Radiance/BIO4",
+              "to": ""
+            }
+          ]
+        },
+        {
+          "name": "Assisted",
+          "type": "difficulty",
+          "required": true,
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Hollow Radiance/Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "Hollow Radiance/BIO4",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "Extra Difficulties/Assisted/Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "Extra Difficulties/Assisted/BIO4",
+              "to": ""
+            }
+          ]
+        },
+        {
+          "name": "Hard",
+          "type": "difficulty",
+          "required": true,
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Hollow Radiance/Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "Hollow Radiance/BIO4",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "Extra Difficulties/Hard/Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "Extra Difficulties/Hard/BIO4",
+              "to": ""
+            }
+          ]
         }
       ],
       "modLength": "medium",
       "lootDensity": "medium",
       "difficulty": "Medium",
-      "platformSupport": "original",
       "id": 10279
     },
     {
