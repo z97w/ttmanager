@@ -2482,7 +2482,7 @@
     {
       "name": "HD Project",
       "author": "Cris & Albert",
-      "about": "Full HD Project texture overhaul for Resident Evil 4. Pick the version you want: 1.1 or 2018.",
+      "about": "Full HD Project texture overhaul for Resident Evil 4. Pick the version you want: 1.0, 1.1 or 2018.",
       "source": "https://hevilzplatform.com/mod/10227",
       "image": "https://i.imgur.com/q3ir0xu.jpeg",
       "download": "https://www.mediafire.com/file/yo9fir0g3mgnovp/Re4_UHD_Steam_HD_Project_1.1_P1.rar/file",
@@ -2500,6 +2500,28 @@
         "options": [
           {
             "id": "1.1",
+            "label": "1.0",
+            "installType": "standard-bin32-bio4",
+            "downloadParts": [
+              {
+                "url": "https://www.mediafire.com/file/yo9fir0g3mgnovp/Re4_UHD_Steam_HD_Project_1.1_P1.rar/file",
+                "sizeBytes": 19832011489,
+                "folders": [
+                  "BIO4"
+                ]
+              },
+              {
+                "url": "https://www.mediafire.com/file/yirx57828rc676y/Re4_UHD_Steam_HD_Project_1.1_P2.rar/file",
+                "sizeBytes": 18522046464,
+                "folders": [
+                  "Bin32",
+                  "BIO4"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "2018",
             "label": "1.1",
             "installType": "standard-bin32-bio4",
             "downloadParts": [
