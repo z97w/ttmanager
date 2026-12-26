@@ -4181,21 +4181,64 @@
       "installType": "bin32-bio4-files"
     },
     {
-      "id": 10178,
-      "published": true,
-      "localOnly": false,
-      "source": "https://hevilzplatform.com/mod/10178",
       "name": "Jump Scare",
       "author": "RE Master",
       "about": "By RE Master. Hard difficulty full overhaul mod.",
-      "modLength": "long",
-      "platformSupport": "original",
-      "lootDensity": "abundant",
-      "difficulty": "Hard",
-      "category": "storyMods",
+      "source": "https://hevilzplatform.com/mod/10178",
       "image": "https://cdn.jsdelivr.net/gh/hevillz/hevilz-assets@main/story/31.jpg",
       "download": "https://www.mediafire.com/file/29vh57yn47y6tms/RE4_JUMP_SCAER_mod-easy.rar/file",
-      "installType": "standard-bin32-bio4"
+      "category": "storyMods",
+      "platformSupport": "original",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": "standard-bin32-bio4",
+      "installGuide": [],
+      "patches": [
+        {
+          "name": "Easy",
+          "type": "difficulty",
+          "required": true,
+          "download": "https://www.mediafire.com/file/29vh57yn47y6tms/RE4_JUMP_SCAER_mod-easy.rar/file",
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "BIO4",
+              "to": ""
+            }
+          ]
+        },
+        {
+          "name": "No Hope",
+          "type": "difficulty",
+          "required": true,
+          "download": "https://www.mediafire.com/file/bgkc7cn8wh5yz4y/RE4_Jump_Scare_mod-No_hope.rar/file",
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "BIO4",
+              "to": ""
+            }
+          ]
+        }
+      ],
+      "modLength": "long",
+      "lootDensity": "abundant",
+      "difficulty": "Hard",
+      "id": 10178
     },
     {
       "id": 10179,
