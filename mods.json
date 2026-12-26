@@ -2992,30 +2992,59 @@
       "installType": "standard-bin32-bio4"
     },
     {
-      "id": 10118,
-      "published": false,
-      "localOnly": false,
-      "source": "https://hevilzplatform.com/mod/10118",
       "name": "Castle Trap",
       "author": "Hevilz",
       "about": "By Hevilz. Easy difficulty full overhaul mod.",
-      "modLength": "short",
-      "platformSupport": "original",
-      "lootDensity": "medium",
-      "difficulty": "Easy",
+      "source": "https://hevilzplatform.com/mod/10118",
+      "image": "https://cdn.jsdelivr.net/gh/hevillz/hevilz-assets@main/story/97.jpg",
+      "download": "https://www.mediafire.com/file/7c13mz29zlrdhvy/Re4-UHD_Castle_Trap_Normal_Difficulty.rar/file",
       "category": [
         "storyMods",
         "byHevilz"
       ],
-      "image": "https://cdn.jsdelivr.net/gh/hevillz/hevilz-assets@main/story/97.jpg",
-      "download": "https://www.mediafire.com/file/7c13mz29zlrdhvy/Re4-UHD_Castle_Trap_Normal_Difficulty.rar/file",
+      "platformSupport": "original",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
       "installGuide": [
         {
           "action": "copy",
-          "from": "***FILL_IN_ARCHIVE_INTERNAL_PATH***",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "from": "Bin32",
+          "to": ""
+        },
+        {
+          "action": "copy",
+          "from": "BIO4",
+          "to": ""
         }
-      ]
+      ],
+      "patches": [
+        {
+          "name": "Lift Crash Fix",
+          "type": "patch",
+          "required": false,
+          "download": "https://www.mediafire.com/file/4h1ibagsf0jgkqs",
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "BIO4",
+              "to": ""
+            }
+          ]
+        }
+      ],
+      "modLength": "short",
+      "lootDensity": "medium",
+      "difficulty": "Easy",
+      "id": 10118
     },
     {
       "id": 10119,
