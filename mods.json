@@ -2499,7 +2499,7 @@
         "label": "HD Project",
         "options": [
           {
-            "id": "1.1",
+            "id": "1.0",
             "label": "1.0",
             "installType": "standard-bin32-bio4",
             "downloadParts": [
@@ -2521,7 +2521,7 @@
             ]
           },
           {
-            "id": "2018",
+            "id": "1.1",
             "label": "1.1",
             "installType": "standard-bin32-bio4",
             "downloadParts": [
