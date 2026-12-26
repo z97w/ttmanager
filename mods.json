@@ -6304,6 +6304,37 @@
       "skinType": "noJacket",
       "platformSupport": "both",
       "id": 10283
+    },
+    {
+      "name": "Jamjoom Mod",
+      "author": "Abotsleem",
+      "about": "Jamjoom Mod by Abotsleem. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10314",
+      "image": "https://i.imgur.com/SYp5pZL.jpeg",
+      "download": "https://www.mediafire.com/file/qvmdivhbe2798w3/Jamjoom+The+Hardest+(+By+Abotsleem+19+).rar/file",
+      "category": "storyMods",
+      "platformSupport": "original",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
+      "installGuide": [
+        {
+          "action": "copy",
+          "from": "Bin32",
+          "to": ""
+        },
+        {
+          "action": "copy",
+          "from": "BIO4",
+          "to": ""
+        }
+      ],
+      "modLength": "short",
+      "lootDensity": "low",
+      "difficulty": "Very Hard",
+      "id": 10314
     }
   ]
 }
