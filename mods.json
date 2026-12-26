@@ -4712,21 +4712,74 @@
       "installType": "standard-bin32-bio4"
     },
     {
-      "id": 10206,
-      "published": true,
-      "localOnly": false,
-      "source": "https://hevilzplatform.com/mod/10206",
       "name": "Prison of The Evil",
       "author": "leo lima",
       "about": "By leo lima. Medium difficulty full overhaul mod.",
-      "modLength": "long",
-      "platformSupport": "hd",
-      "lootDensity": "medium",
-      "difficulty": "Medium",
-      "category": "storyMods",
+      "source": "https://hevilzplatform.com/mod/10206",
       "image": "https://cdn.jsdelivr.net/gh/hevillz/hevilz-assets@main/story/4.jpg",
       "download": "https://www.mediafire.com/file/w62g0v9wsl1l8vi/PRISON_OF_THE_EVIL.rar/file",
-      "installType": "bin32-bio4-files"
+      "category": "storyMods",
+      "platformSupport": "hd",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": "bin32-bio4-files",
+      "installGuide": [],
+      "patches": [
+        {
+          "name": "Hard",
+          "type": "difficulty",
+          "required": true,
+          "download": "https://www.mediafire.com/file/c6w12tmph3wvvti/PRISON_OF_THE_EVIL_HARD.rar/file",
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "BIO4",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "FILES",
+              "to": ""
+            }
+          ]
+        },
+        {
+          "name": "Very Hard",
+          "type": "difficulty",
+          "required": true,
+          "download": "https://www.mediafire.com/file/sizerpazrz7nsjt/PRISON_OF_THE_EVIL_VERY_HARD.rar",
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "BIO4",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "FILES",
+              "to": ""
+            }
+          ]
+        }
+      ],
+      "modLength": "long",
+      "lootDensity": "medium",
+      "difficulty": "Medium",
+      "id": 10206
     },
     {
       "id": 10207,
