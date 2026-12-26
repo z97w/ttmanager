@@ -4885,27 +4885,30 @@
       "installType": "standard-bin32-bio4"
     },
     {
-      "id": 10211,
-      "published": false,
-      "localOnly": false,
-      "source": "https://hevilzplatform.com/mod/10211",
       "name": "Arrange HD Project",
       "author": "LuisWebber",
       "about": "By LuisWebber. Medium difficulty full overhaul mod.",
-      "modLength": "long",
-      "platformSupport": "hd",
-      "lootDensity": "medium",
-      "difficulty": "Medium",
-      "category": "storyMods",
+      "source": "https://hevilzplatform.com/mod/10211",
       "image": "https://i.imgur.com/d5lx9Tf.jpeg",
-      "download": "https://www.nexusmods.com/residentevil4/mods/351?tab=files&file_id=900",
+      "download": "https://www.nexusmods.com/residentevil4/mods/351?tab=files&file_id=1331",
+      "category": "storyMods",
+      "platformSupport": "hd",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
       "installGuide": [
         {
           "action": "copy",
-          "from": "***FILL_IN_ARCHIVE_INTERNAL_PATH***",
-          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+          "from": "Arrange Mod FOR HD PROJECT 1.1/BIO4",
+          "to": ""
         }
-      ]
+      ],
+      "modLength": "long",
+      "lootDensity": "medium",
+      "difficulty": "Medium",
+      "id": 10211
     },
     {
       "id": 10212,
