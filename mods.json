@@ -3396,21 +3396,45 @@
       "installType": "standard-bin32-bio4"
     },
     {
-      "id": 10140,
-      "published": true,
-      "localOnly": false,
-      "source": "https://hevilzplatform.com/mod/10140",
       "name": "Breaking Skulls",
       "author": "ZFGAMING",
       "about": "By ZFGAMING. Very Hard difficulty full overhaul mod.",
-      "modLength": "long",
-      "platformSupport": "original",
-      "lootDensity": "abundant",
-      "difficulty": "Very Hard",
-      "category": "storyMods",
+      "source": "https://hevilzplatform.com/mod/10140",
       "image": "https://cdn.jsdelivr.net/gh/hevillz/hevilz-assets@main/story/75.jpg",
       "download": "https://www.mediafire.com/file/o8fbld4vfc510bw/BREAKING_SKULLS_NORMAL.rar/file",
-      "installType": "standard-bin32-bio4"
+      "category": "storyMods",
+      "platformSupport": "original",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": "standard-bin32-bio4",
+      "installGuide": [],
+      "patches": [
+        {
+          "name": "Hard",
+          "type": "difficulty",
+          "required": true,
+          "download": "https://www.mediafire.com/file/ff1clm9ctolpast/BREAKING_SKULLS_HARD.rar/file",
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "BIO4",
+              "to": ""
+            }
+          ]
+        }
+      ],
+      "modLength": "long",
+      "lootDensity": "abundant",
+      "difficulty": "Very Hard",
+      "id": 10140
     },
     {
       "id": 10141,
