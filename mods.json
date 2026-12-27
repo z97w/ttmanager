@@ -4741,6 +4741,30 @@
               "to": ""
             }
           ]
+        },
+        {
+          "name": "No Hope (author version)",
+          "type": "difficulty",
+          "required": true,
+          "download": "https://www.mediafire.com/file/bgkc7cn8wh5yz4y/RE4_Jump_Scare_mod-No_hope.rar/file",
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "BIO4",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "作者版启动器/bio4.exe",
+              "to": ""
+            }
+          ]
         }
       ],
       "modLength": "long",
