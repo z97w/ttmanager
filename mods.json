@@ -1362,17 +1362,35 @@
       "skinType": "noJacket"
     },
     {
-      "id": 10014,
-      "published": true,
-      "localOnly": false,
-      "source": "https://hevilzplatform.com/mod/10014",
       "name": "Wesker Midnight Coat",
       "author": "Hevilz & Negaarmax",
       "about": "Wesker RE5 midnight coat conversion.",
-      "category": "characters",
+      "source": "https://hevilzplatform.com/mod/10014",
       "image": "https://i.ytimg.com/vi/Ue0OJO5GTmU/hqdefault.jpg",
       "download": "https://www.mediafire.com/file/zvym21ulq633nsf/Re4-UHD_Wesker_Re5_Midnight_Coat_Mod_By_Hevilz.rar/file",
-      "installType": "character-bio4-folder"
+      "category": "characters",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": "character-bio4-folder",
+      "installGuide": [],
+      "patches": [
+        {
+          "name": "Only if the trainer has problems",
+          "type": "patch",
+          "required": false,
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Bin32",
+              "to": ""
+            }
+          ]
+        }
+      ],
+      "id": 10014
     },
     {
       "id": 10015,
