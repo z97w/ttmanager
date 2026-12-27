@@ -5171,21 +5171,154 @@
       "installType": "standard-bin32-bio4"
     },
     {
-      "id": 10201,
-      "published": true,
-      "localOnly": false,
-      "source": "https://hevilzplatform.com/mod/10201",
       "name": "Dark Inferno",
       "author": "ScoovyHD",
       "about": "By ScoovyHD. Medium difficulty full overhaul mod.",
-      "modLength": "medium",
-      "platformSupport": "hd",
-      "lootDensity": "medium",
-      "difficulty": "Medium",
-      "category": "storyMods",
+      "source": "https://hevilzplatform.com/mod/10201",
       "image": "https://cdn.jsdelivr.net/gh/hevillz/hevilz-assets@main/story/7.jpg",
       "download": "https://drive.google.com/file/d/1HedKr0gclx1snWnTxMpU6iiP7ae48Fcs/view",
-      "installType": "standard-bin32-bio4"
+      "category": "storyMods",
+      "platformSupport": "hd",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": "standard-bin32-bio4",
+      "installGuide": [],
+      "patches": [
+        {
+          "name": "Normal",
+          "type": "difficulty",
+          "required": true,
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "BIO4",
+              "to": ""
+            }
+          ]
+        },
+        {
+          "name": "Easy",
+          "type": "difficulty",
+          "required": true,
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "BIO4",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "Extra Difficulties/Easy/Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "Extra Difficulties/Easy/BIO4",
+              "to": ""
+            }
+          ]
+        },
+        {
+          "name": "Hard",
+          "type": "difficulty",
+          "required": true,
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "BIO4",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "Extra Difficulties/Hard/Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "Extra Difficulties/Hard/BIO4",
+              "to": ""
+            }
+          ]
+        },
+        {
+          "name": "Inferno",
+          "type": "difficulty",
+          "required": true,
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "BIO4",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "Extra Difficulties/Inferno/Bin32",
+              "to": ""
+            },
+            {
+              "action": "copy",
+              "from": "Extra Difficulties/Inferno/BIO4",
+              "to": ""
+            }
+          ]
+        },
+        {
+          "name": "Enable parry (not for Inferno)",
+          "type": "patch",
+          "required": false,
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Extra Difficulties/Enable Parry/Bin32",
+              "to": ""
+            }
+          ]
+        },
+        {
+          "name": "Disable parry",
+          "type": "patch",
+          "required": false,
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Extra Difficulties/Disable Parry/Bin32",
+              "to": ""
+            }
+          ]
+        }
+      ],
+      "modLength": "medium",
+      "lootDensity": "medium",
+      "difficulty": "Medium",
+      "id": 10201
     },
     {
       "id": 10202,
