@@ -726,19 +726,21 @@
       }
     },
     {
-      "id": 10007,
-      "published": true,
-      "localOnly": false,
-      "source": "https://hevilzplatform.com/mod/10007",
       "name": "New Weapons Pack",
       "author": "Hevilz",
       "about": "Large new weapon model set with multiple difficulty variants.",
+      "source": "https://hevilzplatform.com/mod/10007",
+      "image": "https://i.ytimg.com/vi/58NOwsbKrY4/hqdefault.jpg",
+      "download": "https://www.mediafire.com/file/kdk4lw3bagx40u7/New+Weapons+Pack+(Steam+Version).rar/file",
       "category": [
         "weapons",
         "byHevilz"
       ],
-      "image": "https://i.ytimg.com/vi/58NOwsbKrY4/hqdefault.jpg",
-      "download": "https://www.mediafire.com/file/kdk4lw3bagx40u7/New+Weapons+Pack+(Steam+Version).rar/file",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
       "installGuide": [
         {
           "action": "copy",
@@ -801,7 +803,404 @@
           "from": "Bin32",
           "to": "Bin32"
         }
-      ]
+      ],
+      "patches": [
+        {
+          "name": "Arrange",
+          "type": "patch",
+          "required": true,
+          "download": "https://www.mediafire.com/file/xerk9n395gep1a0/New+Weapons+Pack+Steam-Arrange.rar/file",
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "snd",
+              "to": "BIO4/snd"
+            },
+            {
+              "action": "copy",
+              "from": "core.udas",
+              "to": "BIO4/Etc/core.udas"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/ImagePackHD",
+              "from": "New Weapons Pack Steam-Arrange/Must Be Deleted From Your Game/ImagePackHD"
+            },
+            {
+              "action": "copy",
+              "from": "ImagePackHD",
+              "to": "BIO4/ImagePackHD"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/Em",
+              "from": "New Weapons Pack Steam-Arrange/Must Be Deleted From Your Game/Em"
+            },
+            {
+              "action": "copy",
+              "from": "Em",
+              "to": "BIO4/Em"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/SS/cmn",
+              "from": "New Weapons Pack Steam-Arrange/Must Be Deleted From Your Game/SS/cmn"
+            },
+            {
+              "action": "copy",
+              "from": "SS/cmn",
+              "to": "BIO4/SS/cmn"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/SS/item",
+              "from": "New Weapons Pack Steam-Arrange/Must Be Deleted From Your Game/SS/item"
+            },
+            {
+              "action": "copy",
+              "from": "SS/item",
+              "to": "BIO4/SS/item"
+            }
+          ]
+        },
+        {
+          "name": "Life In Hell",
+          "type": "patch",
+          "required": true,
+          "download": "https://www.mediafire.com/file/bi8t4yiemnxabxp/New+Weapons+Pack+Steam-Life+In+Hell.rar/file",
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "snd",
+              "to": "BIO4/snd"
+            },
+            {
+              "action": "copy",
+              "from": "core.udas",
+              "to": "BIO4/Etc/core.udas"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/ImagePackHD",
+              "from": "New Weapons Pack Steam-Life In Hell/Must Be Deleted From Your Game/ImagePackHD"
+            },
+            {
+              "action": "copy",
+              "from": "ImagePackHD",
+              "to": "BIO4/ImagePackHD"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/Em",
+              "from": "New Weapons Pack Steam-Life In Hell/Must Be Deleted From Your Game/Em"
+            },
+            {
+              "action": "copy",
+              "from": "Em",
+              "to": "BIO4/Em"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/SS/cmn",
+              "from": "New Weapons Pack Steam-Life In Hell/Must Be Deleted From Your Game/SS/cmn"
+            },
+            {
+              "action": "copy",
+              "from": "SS/cmn",
+              "to": "BIO4/SS/cmn"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/SS/item",
+              "from": "New Weapons Pack Steam-Life In Hell/Must Be Deleted From Your Game/SS/item"
+            },
+            {
+              "action": "copy",
+              "from": "SS/item",
+              "to": "BIO4/SS/item"
+            },
+            {
+              "action": "copy",
+              "from": "SS/eng/ss_pzzl.dat",
+              "to": "BIO4/SS/eng/ss_pzzl.dat"
+            },
+            {
+              "action": "copy",
+              "from": "Bin32",
+              "to": "Bin32"
+            }
+          ]
+        },
+        {
+          "name": "Rising Of Evil N-H-VH",
+          "type": "patch",
+          "required": true,
+          "download": "https://www.mediafire.com/file/qwgrvs1phvwo08i/New+Weapons+Pack+Steam-Rising+Of+Evil+N-H-VH.rar/file",
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "snd",
+              "to": "BIO4/snd"
+            },
+            {
+              "action": "copy",
+              "from": "core.udas",
+              "to": "BIO4/Etc/core.udas"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/ImagePackHD",
+              "from": "New Weapons Pack Steam-Rising Of Evil N-H-VH/Must Be Deleted From Your Game/ImagePackHD"
+            },
+            {
+              "action": "copy",
+              "from": "ImagePackHD",
+              "to": "BIO4/ImagePackHD"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/Em",
+              "from": "New Weapons Pack Steam-Rising Of Evil N-H-VH/Must Be Deleted From Your Game/Em"
+            },
+            {
+              "action": "copy",
+              "from": "Em",
+              "to": "BIO4/Em"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/SS/cmn",
+              "from": "New Weapons Pack Steam-Rising Of Evil N-H-VH/Must Be Deleted From Your Game/SS/cmn"
+            },
+            {
+              "action": "copy",
+              "from": "SS/cmn",
+              "to": "BIO4/SS/cmn"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/SS/item",
+              "from": "New Weapons Pack Steam-Rising Of Evil N-H-VH/Must Be Deleted From Your Game/SS/item"
+            },
+            {
+              "action": "copy",
+              "from": "SS/item",
+              "to": "BIO4/SS/item"
+            },
+            {
+              "action": "copy",
+              "from": "SS/eng/ss_pzzl.dat",
+              "to": "BIO4/SS/eng/ss_pzzl.dat"
+            },
+            {
+              "action": "copy",
+              "from": "Bin32",
+              "to": "Bin32"
+            }
+          ]
+        },
+        {
+          "name": "Rising Of Evil UH-I-IP",
+          "type": "patch",
+          "required": true,
+          "download": "https://www.mediafire.com/file/k15e43fn0115ioj/New+Weapons+Pack+Steam-Rising+Of+Evil+UH-I-IP.rar/file",
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "snd",
+              "to": "BIO4/snd"
+            },
+            {
+              "action": "copy",
+              "from": "core.udas",
+              "to": "BIO4/Etc/core.udas"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/ImagePackHD",
+              "from": "New Weapons Pack Steam-Rising Of Evil UH-I-IP/Must Be Deleted From Your Game/ImagePackHD"
+            },
+            {
+              "action": "copy",
+              "from": "ImagePackHD",
+              "to": "BIO4/ImagePackHD"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/Em",
+              "from": "New Weapons Pack Steam-Rising Of Evil UH-I-IP/Must Be Deleted From Your Game/Em"
+            },
+            {
+              "action": "copy",
+              "from": "Em",
+              "to": "BIO4/Em"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/SS/cmn",
+              "from": "New Weapons Pack Steam-Rising Of Evil UH-I-IP/Must Be Deleted From Your Game/SS/cmn"
+            },
+            {
+              "action": "copy",
+              "from": "SS/cmn",
+              "to": "BIO4/SS/cmn"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/SS/item",
+              "from": "New Weapons Pack Steam-Rising Of Evil UH-I-IP/Must Be Deleted From Your Game/SS/item"
+            },
+            {
+              "action": "copy",
+              "from": "SS/item",
+              "to": "BIO4/SS/item"
+            },
+            {
+              "action": "copy",
+              "from": "SS/eng/ss_pzzl.dat",
+              "to": "BIO4/SS/eng/ss_pzzl.dat"
+            }
+          ]
+        },
+        {
+          "name": "Los Crackudos / Frentic",
+          "type": "patch",
+          "required": true,
+          "download": "https://www.mediafire.com/file/wflrlmvf5wyzour/New+Weapons+Pack+Steam-Los+Crackudos+++Frentic.rar/file",
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "snd",
+              "to": "BIO4/snd"
+            },
+            {
+              "action": "copy",
+              "from": "core.udas",
+              "to": "BIO4/Etc/core.udas"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/ImagePackHD",
+              "from": "New Weapons Pack Steam-Los Crackudos + Frentic/Must Be Deleted From Your Game/ImagePackHD"
+            },
+            {
+              "action": "copy",
+              "from": "ImagePackHD",
+              "to": "BIO4/ImagePackHD"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/Em",
+              "from": "New Weapons Pack Steam-Los Crackudos + Frentic/Must Be Deleted From Your Game/Em"
+            },
+            {
+              "action": "copy",
+              "from": "Em",
+              "to": "BIO4/Em"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/SS/cmn",
+              "from": "New Weapons Pack Steam-Los Crackudos + Frentic/Must Be Deleted From Your Game/SS/cmn"
+            },
+            {
+              "action": "copy",
+              "from": "SS/cmn",
+              "to": "BIO4/SS/cmn"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/SS/item",
+              "from": "New Weapons Pack Steam-Los Crackudos + Frentic/Must Be Deleted From Your Game/SS/item"
+            },
+            {
+              "action": "copy",
+              "from": "SS/item",
+              "to": "BIO4/SS/item"
+            },
+            {
+              "action": "copy",
+              "from": "SS/eng/ss_pzzl.dat",
+              "to": "BIO4/SS/eng/ss_pzzl.dat"
+            }
+          ]
+        },
+        {
+          "name": "Piece Of Cake",
+          "type": "patch",
+          "required": true,
+          "download": "https://www.mediafire.com/file/lk8lbj9hl1z259x/New+Weapons+Pack+Steam-Piece+Of+Cake.rar/file",
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "snd",
+              "to": "BIO4/snd"
+            },
+            {
+              "action": "copy",
+              "from": "core.udas",
+              "to": "BIO4/Etc/core.udas"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/ImagePackHD",
+              "from": "New Weapons Pack Steam-Piece Of Cake/Must Be Deleted From Your Game/ImagePackHD"
+            },
+            {
+              "action": "copy",
+              "from": "ImagePackHD",
+              "to": "BIO4/ImagePackHD"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/Em",
+              "from": "New Weapons Pack Steam-Piece Of Cake/Must Be Deleted From Your Game/Em"
+            },
+            {
+              "action": "copy",
+              "from": "Em",
+              "to": "BIO4/Em"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/SS/cmn",
+              "from": "New Weapons Pack Steam-Piece Of Cake/Must Be Deleted From Your Game/SS/cmn"
+            },
+            {
+              "action": "copy",
+              "from": "SS/cmn",
+              "to": "BIO4/SS/cmn"
+            },
+            {
+              "action": "deleteMatching",
+              "to": "BIO4/SS/item",
+              "from": "New Weapons Pack Steam-Piece Of Cake/Must Be Deleted From Your Game/SS/item"
+            },
+            {
+              "action": "copy",
+              "from": "SS/item",
+              "to": "BIO4/SS/item"
+            },
+            {
+              "action": "copy",
+              "from": "SS/eng/ss_pzzl.dat",
+              "to": "BIO4/SS/eng/ss_pzzl.dat"
+            },
+            {
+              "action": "copy",
+              "from": "Bin32",
+              "to": "Bin32"
+            }
+          ]
+        }
+      ],
+      "id": 10007
     },
     {
       "id": 10008,
