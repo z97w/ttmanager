@@ -5698,21 +5698,39 @@
       ]
     },
     {
-      "id": 10219,
-      "published": true,
-      "localOnly": false,
-      "source": "https://hevilzplatform.com/mod/10219",
       "name": "The Sin Mod",
       "author": "Mubarak",
       "about": "By Mubarak Hard Difficulty mod",
-      "modLength": "medium",
-      "platformSupport": "hd",
-      "lootDensity": "abundant",
-      "difficulty": "Hard",
-      "category": "storyMods",
+      "source": "https://hevilzplatform.com/mod/10219",
       "image": "https://i.imgur.com/kAxjsmt.jpeg",
       "download": "https://www.mediafire.com/file/2jwyooonwtj3ocz/The+sin+mod++hd+project+.rar/file",
-      "installType": "standard-bin32-bio4"
+      "category": "storyMods",
+      "platformSupport": "hd",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": "standard-bin32-bio4",
+      "installGuide": [],
+      "patches": [
+        {
+          "name": "Patch",
+          "type": "patch",
+          "required": false,
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "patch/BIO4",
+              "to": ""
+            }
+          ]
+        }
+      ],
+      "modLength": "medium",
+      "lootDensity": "abundant",
+      "difficulty": "Hard",
+      "id": 10219
     },
     {
       "id": 10221,
