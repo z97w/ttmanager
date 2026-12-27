@@ -3783,21 +3783,39 @@
       ]
     },
     {
-      "id": 10134,
-      "published": true,
-      "localOnly": false,
-      "source": "https://hevilzplatform.com/mod/10134",
       "name": "Execution",
       "author": "DN? é você?",
       "about": "By DN? é você?. Medium difficulty full overhaul mod.",
-      "modLength": "medium",
-      "platformSupport": "hd",
-      "lootDensity": "abundant",
-      "difficulty": "Medium",
-      "category": "storyMods",
+      "source": "https://hevilzplatform.com/mod/10134",
       "image": "https://cdn.jsdelivr.net/gh/hevillz/hevilz-assets@main/story/81.jpg",
       "download": "https://www.mediafire.com/file/5m8pjx9cz844y8a/EXECUTION+PORT+STEAM.rar/file",
-      "installType": "standard-bin32-bio4"
+      "category": "storyMods",
+      "platformSupport": "hd",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": "standard-bin32-bio4",
+      "installGuide": [],
+      "patches": [
+        {
+          "name": "No stacking, no laser sight, less starting health",
+          "type": "patch",
+          "required": false,
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "UPDATE/bio4.exe",
+              "to": ""
+            }
+          ]
+        }
+      ],
+      "modLength": "medium",
+      "lootDensity": "abundant",
+      "difficulty": "Medium",
+      "id": 10134
     },
     {
       "id": 10135,
