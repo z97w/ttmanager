@@ -3676,21 +3676,39 @@
       ]
     },
     {
-      "id": 10130,
-      "published": true,
-      "localOnly": false,
-      "source": "https://hevilzplatform.com/mod/10130",
       "name": "Black Night",
       "author": "Mubarak",
       "about": "By Mubarak. Hard difficulty full overhaul mod.",
-      "modLength": "medium",
-      "platformSupport": "hd",
-      "lootDensity": "abundant",
-      "difficulty": "Hard",
-      "category": "storyMods",
+      "source": "https://hevilzplatform.com/mod/10130",
       "image": "https://cdn.jsdelivr.net/gh/hevillz/hevilz-assets@main/story/85.jpg",
       "download": "https://www.mediafire.com/file/12tvkce6mji0eav/Black+Night.rar/file",
-      "installType": "standard-bin32-bio4"
+      "category": "storyMods",
+      "platformSupport": "hd",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": "standard-bin32-bio4",
+      "installGuide": [],
+      "patches": [
+        {
+          "name": "Patch 1",
+          "type": "patch",
+          "required": false,
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "patch/patch 1/BIO4",
+              "to": ""
+            }
+          ]
+        }
+      ],
+      "modLength": "medium",
+      "lootDensity": "abundant",
+      "difficulty": "Hard",
+      "id": 10130
     },
     {
       "id": 10131,
