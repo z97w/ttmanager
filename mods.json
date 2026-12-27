@@ -3208,21 +3208,39 @@
       "installType": "standard-bin32-bio4"
     },
     {
-      "id": 10106,
-      "published": true,
-      "localOnly": false,
-      "source": "https://hevilzplatform.com/mod/10106",
       "name": "The Dark Way",
       "author": "AB7",
       "about": "By AB7. Hard difficulty full overhaul mod.",
-      "modLength": "medium",
-      "platformSupport": "original",
-      "lootDensity": "medium",
-      "difficulty": "Hard",
-      "category": "storyMods",
+      "source": "https://hevilzplatform.com/mod/10106",
       "image": "https://i.imgur.com/JXUUJyA.jpeg",
       "download": "https://www.mediafire.com/file_premium/ca93rcl6twjfnso/The_DARK_WAY_BY_AB7.rar/file",
-      "installType": "standard-bin32-bio4"
+      "category": "storyMods",
+      "platformSupport": "original",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": "standard-bin32-bio4",
+      "installGuide": [],
+      "patches": [
+        {
+          "name": "Leon skin by 4g_z",
+          "type": "patch",
+          "required": false,
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Skin Leon by 4g_z/01000000.pack",
+              "to": "BIO4/ImagePackHD"
+            }
+          ]
+        }
+      ],
+      "modLength": "medium",
+      "lootDensity": "medium",
+      "difficulty": "Hard",
+      "id": 10106
     },
     {
       "id": 10107,
