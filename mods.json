@@ -5393,21 +5393,39 @@
       "installType": "standard-bin32-bio4"
     },
     {
-      "id": 10208,
-      "published": true,
-      "localOnly": false,
-      "source": "https://hevilzplatform.com/mod/10208",
       "name": "Prepare To Die HD Project",
       "author": "Leo Lima & Kteo",
       "about": "By Leo Lima & Kteo. Medium difficulty full overhaul mod.",
-      "modLength": "long",
-      "platformSupport": "hd",
-      "lootDensity": "abundant",
-      "difficulty": "Medium",
-      "category": "storyMods",
+      "source": "https://hevilzplatform.com/mod/10208",
       "image": "https://i.imgur.com/fZ4c4dF.jpeg",
       "download": "https://www.mediafire.com/file/dmu5rc62ccfan3g/Prepare+to+Die+UHD+Higher+Version+(HD+Project+1.1).rar/file",
-      "installType": "standard-bin32-bio4"
+      "category": "storyMods",
+      "platformSupport": "hd",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": "standard-bin32-bio4",
+      "installGuide": [],
+      "patches": [
+        {
+          "name": "Ammo stacking 999",
+          "type": "patch",
+          "required": false,
+          "installType": null,
+          "installGuide": [
+            {
+              "action": "copy",
+              "from": "Optional Patch/Bin32",
+              "to": ""
+            }
+          ]
+        }
+      ],
+      "modLength": "long",
+      "lootDensity": "abundant",
+      "difficulty": "Medium",
+      "id": 10208
     },
     {
       "id": 10209,
