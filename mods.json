@@ -3010,11 +3010,11 @@
     },
     {
       "name": "Ammo Stacking",
-      "author": "ZORO333",
+      "author": "BN_LOS",
       "about": "Combines ammo types into stacked inventory slots.",
       "source": "https://hevilzplatform.com/mod/10098",
       "image": "https://i.imgur.com/F7Jkob7.jpeg",
-      "download": "https://www.mediafire.com/file/zmg9tlzthozh1f1/Ammo+Stacking.rar/file",
+      "download": "https://www.mediafire.com/file/pqh43lri39vca0u/Re4-UHD+Ammo+Stacking.rar/file",
       "category": "others",
       "published": true,
       "hidden": false,
@@ -5720,7 +5720,7 @@
       "about": "By LuisWebber. Medium difficulty full overhaul mod.",
       "source": "https://hevilzplatform.com/mod/10211",
       "image": "https://i.imgur.com/d5lx9Tf.jpeg",
-      "download": "https://www.nexusmods.com/residentevil4/mods/351?tab=files&file_id=1331",
+      "download": "https://www.nexusmods.com/residentevil4/mods/351?tab=files&file_id=900",
       "category": "storyMods",
       "platformSupport": "hd",
       "published": true,
@@ -6863,7 +6863,7 @@
       "installType": "skin-bio4-folder",
       "installGuide": [],
       "character": "ashley",
-      "skinType": "normalAshley",
+      "skinType": "noJacket",
       "platformSupport": "both",
       "id": 10293
     },
@@ -7411,6 +7411,50 @@
       "skinType": "noJacket",
       "platformSupport": "both",
       "id": 10327
+    },
+    {
+      "name": "CRAZY Mega",
+      "author": "3z",
+      "about": "CRAZY Mega by 3z. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10325",
+      "image": "https://i.imgur.com/aIMJUHf.jpeg",
+      "download": "https://www.mediafire.com/file/2w5djx336blsp7b/Crazy+Mega.rar/file",
+      "category": "enemies",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
+      "installGuide": [
+        {
+          "action": "copy",
+          "from": "BIO4",
+          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+        }
+      ],
+      "id": 10325
+    },
+    {
+      "name": "Kaiyo's MEGA",
+      "author": "Kaiyo",
+      "about": "Kaiyo's MEGA by Kaiyo. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10317",
+      "image": "https://i.imgur.com/c64ONJ2.jpeg",
+      "download": "https://www.mediafire.com/file/l2hqcjwfc6gut4a/Kaiyo's+Mega.rar/file",
+      "category": "enemies",
+      "published": false,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": null,
+      "installGuide": [
+        {
+          "action": "copy",
+          "from": "BIO4",
+          "to": "***FILL_IN_GAME_RELATIVE_PATH***"
+        }
+      ],
+      "id": 10317
     }
   ]
 }
