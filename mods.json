@@ -7392,6 +7392,25 @@
       "skinType": "noJacket",
       "platformSupport": "both",
       "id": 10315
+    },
+    {
+      "name": "SHANKS SKIN",
+      "author": "SHANKS",
+      "about": "SHANKS SKIN by SHANKS. A community-contributed modification for the Hevilz archive.",
+      "source": "https://hevilzplatform.com/mod/10327",
+      "image": "https://i.imgur.com/iq150Jx.jpeg",
+      "download": "https://www.mediafire.com/file/lx50ayefb8m39t7/SHANKS+SKIN.rar/file",
+      "category": "skins",
+      "published": true,
+      "hidden": false,
+      "flagged": false,
+      "localOnly": false,
+      "installType": "skin-bio4-folder",
+      "installGuide": [],
+      "character": "leon",
+      "skinType": "noJacket",
+      "platformSupport": "both",
+      "id": 10327
     }
   ]
 }
